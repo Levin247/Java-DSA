@@ -1,11 +1,10 @@
 import java.util.*;
 
-
 public class IterativeSubsequenceNoDuplicate 
 {
     public static void main(String[] args) 
     {
-        int[] arr={1,2,2};
+        int[] arr={1,2,2,1};
 
         List<List<Integer>> ans=subsetDuplicate(arr);
 
@@ -19,6 +18,7 @@ public class IterativeSubsequenceNoDuplicate
 
     static List<List<Integer>> subsetDuplicate(int[] arr)
     {
+        //We do Arrays.sort(arr) so that the duplicate elements will be together.
         Arrays.sort(arr); 
         //Do one without Arrays.sort()
         List<List<Integer>> outer = new ArrayList<>();
@@ -35,7 +35,8 @@ public class IterativeSubsequenceNoDuplicate
             start=0;
             
             //if current and prevoius element is same, start=end+1.
-            if(i>0 && arr[i]==arr[i-1])//i>0 as if i=0 then arr[0] and arr[0-1]=arr[-1] not exisiting.
+            if(i>0 && arr[i]==arr[i-1])
+            //i>0 as if i=0 then arr[0] and arr[0-1]=arr[-1] which is not exisiting.
             {
                 start=end+1;
             }
