@@ -15,11 +15,11 @@ public class Maze
         }
 
         // Call for the Downward(Down) Direction
-        int left=Count(r-1, c);
+        int down=Count(r-1, c);
 
         // Call for the Right Direction
         int right=Count(r,c-1);
 
-        return left+right;
+        return down+right;
     }
 }

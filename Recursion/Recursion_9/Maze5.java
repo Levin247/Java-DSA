@@ -11,6 +11,8 @@ public class Maze5
         AllPath("", 0, 0,board);
     }
     
+    //This prgm will cause a stack overflow.
+    //See Maze6 for correct code
     static void AllPath(String p,int r,int c,boolean[][] maze)
     {
         if(r==maze.length-1 && c==maze[0].length-1)

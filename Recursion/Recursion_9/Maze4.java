@@ -29,11 +29,13 @@ public class Maze4
 
         if(r < maze.length-1)
         {
+            //Down
             Path(p+'D',r+1,c,maze);
         }
 
         if(c < maze[0].length-1)
         {
+            //Right
             Path(p+'R',r,c+1,maze);  
         }
     }

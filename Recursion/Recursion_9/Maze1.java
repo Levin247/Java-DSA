@@ -5,14 +5,16 @@ public class Maze1
         Path("",3,3);
     }
 
-
+    
     static void Path(String p,int r,int c)
     {
+
         if(r==1 && c==1)
         {
             System.out.println(p);
-            return;
+            return; 
         }
+
 
         //Left Recursion Call
         if(r>1)
